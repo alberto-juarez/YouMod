@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Alberto Juárez</title>
+  <meta name="description" content="Get in touch with Alberto Juárez — commissions, inquiries, and collaborations." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ─── Header ─────────────────────────────────────────── -->
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a href="index.html" class="site-name">Alberto Juárez</a>
+
+      <button
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul id="nav-links" class="nav-links" role="list">
+        <li><a href="index.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ─── Contact ────────────────────────────────────────── -->
+  <main>
+    <section class="contact-section">
+      <div class="contact-inner">
+        <p class="contact-eyebrow">Get in Touch</p>
+        <h1 class="contact-title">Let's talk.</h1>
+        <p class="contact-text">
+          For commissions, exhibition inquiries, or general questions about
+          my work, feel free to send me an email. I typically respond within
+          a few days.
+        </p>
+
+        <!-- Replace the href value with your actual email address -->
+        <a href="mailto:your@email.com" class="btn-primary">Send an Email</a>
+
+        <div class="social-links">
+          <p class="social-links-label">Find me online</p>
+
+          <!-- Add your real social URLs below -->
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
+            </svg>
+            Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ─── Footer ─────────────────────────────────────────── -->
+  <footer>
+    <div class="site-footer">
+      <span>&copy; <span id="year"></span> Alberto Juárez. All rights reserved.</span>
+      <div class="footer-social">
+        <a href="mailto:your@email.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

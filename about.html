@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Alberto Juárez</title>
+  <meta name="description" content="About Alberto Juárez — traditional painter working in oil and charcoal." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ─── Header ─────────────────────────────────────────── -->
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a href="index.html" class="site-name">Alberto Juárez</a>
+
+      <button
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul id="nav-links" class="nav-links" role="list">
+        <li><a href="index.html">Gallery</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ─── About ──────────────────────────────────────────── -->
+  <main>
+    <section class="about-section">
+      <div class="about-grid">
+
+        <!-- Photo -->
+        <div>
+          <!-- Replace with: <img src="images/about.jpg" alt="Alberto Juárez" class="about-photo" /> -->
+          <div class="about-photo-placeholder">Your photo here</div>
+        </div>
+
+        <!-- Text -->
+        <div class="about-text">
+          <p class="about-eyebrow">About the Artist</p>
+          <h1 class="about-name">Alberto Juárez</h1>
+
+          <div class="about-body">
+            <p>
+              I am a traditional painter whose work explores the quiet tension
+              between light and shadow — in still lifes, interiors, and the
+              human figure. Each piece is an exercise in patience and
+              observation, an attempt to slow down and look more carefully at
+              the world.
+            </p>
+            <p>
+              Working primarily in oil on linen and panel, I draw from the
+              classical tradition while seeking images that feel alive and
+              present. The studio is where I spend most of my time: building
+              up layers, scraping back, and beginning again.
+            </p>
+            <p>
+              I accept a limited number of commissions each year. If you are
+              interested in a original work or have a specific project in mind,
+              please don't hesitate to reach out.
+            </p>
+          </div>
+
+          <div class="about-details">
+            <div class="about-detail-row">
+              <span class="about-detail-label">Medium</span>
+              <span class="about-detail-value">Oil, charcoal</span>
+            </div>
+            <div class="about-detail-row">
+              <span class="about-detail-label">Based in</span>
+              <span class="about-detail-value">Update your location</span>
+            </div>
+            <div class="about-detail-row">
+              <span class="about-detail-label">Available</span>
+              <span class="about-detail-value">Commissions open</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ─── Footer ─────────────────────────────────────────── -->
+  <footer>
+    <div class="site-footer">
+      <span>&copy; <span id="year"></span> Alberto Juárez. All rights reserved.</span>
+      <div class="footer-social">
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alberto Juárez — Paintings</title>
+  <meta name="description" content="Portfolio of Alberto Juárez — traditional paintings in oil and charcoal." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ─── Header ─────────────────────────────────────────── -->
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a href="index.html" class="site-name">Alberto Juárez</a>
+
+      <button
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul id="nav-links" class="nav-links" role="list">
+        <li><a href="index.html" aria-current="page">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ─── Hero ───────────────────────────────────────────── -->
+  <section class="hero">
+    <p class="hero-eyebrow">Selected Works</p>
+    <h1 class="hero-title">Paintings</h1>
+    <p class="hero-sub">
+      Oil and charcoal works exploring light, form, and quiet moments.
+    </p>
+  </section>
+
+  <!-- ─── Gallery ────────────────────────────────────────── -->
+  <main>
+    <div class="gallery-section">
+      <div id="gallery-grid" class="gallery-grid" role="list" aria-label="Artwork gallery"></div>
+    </div>
+  </main>
+
+  <!-- ─── Lightbox ───────────────────────────────────────── -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Artwork viewer">
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <button class="lightbox-prev" aria-label="Previous artwork">&#8592;</button>
+    <button class="lightbox-next" aria-label="Next artwork">&#8594;</button>
+
+    <div class="lightbox-inner">
+      <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+      <div class="lightbox-caption">
+        <div id="lightbox-title" class="lightbox-caption-title"></div>
+        <div id="lightbox-meta" class="lightbox-caption-meta"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── Footer ─────────────────────────────────────────── -->
+  <footer>
+    <div class="site-footer">
+      <span>&copy; <span id="year"></span> Alberto Juárez. All rights reserved.</span>
+      <div class="footer-social">
+        <a href="contact.html" aria-label="Contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
